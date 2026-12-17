@@ -1,0 +1,12 @@
+[package]
+name = "muse-proxy-launcher"
+version = "0.1.0"
+edition = "2021"
+description = "Per-app proxy launcher for the Microsoft Store / MSIX Facebook.Muse (Meta Muse) app on Windows"
+
+[profile.release]
+opt-level = "z"
+lto = true
+strip = true
+panic = "abort"
+codegen-units = 1
